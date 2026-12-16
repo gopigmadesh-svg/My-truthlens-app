@@ -1,8 +1,8 @@
 # Hi, I'm Madesh 👋
 
-\<h2 align="center">AI & Data Science Developer | Android Developer\</h2>
 
-\<p align="center">   Building intelligent applications using Machine Learning, Android, and Local AI. \</p>
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/Kotlin-Developer-purple?style=for-the-badge&logo=kotlin](https://img.shields.io/badge/Kotlin-Developer-purple?style=for-the-badge\&logo=kotlin)"/>   \<img src="[https://img.shields.io/badge/Python-Machine%20Learning-blue?style=for-the-badge&logo=python](https://img.shields.io/badge/Python-Machine%20Learning-blue?style=for-the-badge\&logo=python)"/>   \<img src="[https://img.shields.io/badge/Android-Developer-green?style=for-the-badge&logo=android](https://img.shields.io/badge/Android-Developer-green?style=for-the-badge\&logo=android)"/>   \<img src="[https://img.shields.io/badge/PHP-Backend-777BB4?style=for-the-badge&logo=php](https://img.shields.io/badge/PHP-Backend-777BB4?style=for-the-badge\&logo=php)"/> \</p>
 
 ---
 
