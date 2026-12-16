@@ -1,4 +1,4 @@
-# Hi, I'm Madesh Gopi 👋
+# Hi, I'm Madesh 👋
 
 \<h2 align="center">AI & Data Science Developer | Android Developer\</h2>
 
